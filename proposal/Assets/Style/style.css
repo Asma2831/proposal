@@ -1,0 +1,337 @@
+@font-face {
+    font-family: "our-font";
+    src: url(/Assets/Font/Milky\ Candy.otf) format(truetype);
+    font-weight: bold;
+}
+
+body {
+    display: flex;
+    background-image: url(/Assets/Images/back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.continer {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    gap: 10px;
+}
+
+.left,
+.between {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    height: 100%;
+    background-color: rgb(202, 227, 238);
+    border-radius: 10px;
+    gap: 5px;
+}
+
+#Resume,
+#profile,
+#information {
+    font-family: 'our-font';
+    width: 90%;
+    height: 15%;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    justify-content: center;
+    justify-self: center;
+    text-align: center;
+    font-size: 90px;
+    background-color: rgb(220, 240, 255);
+    border: dashed rgb(20, 10, 57) 3px;
+    margin-top: 15px;
+    border-radius: 25px;
+}
+
+#profile {
+    border: 0;
+    width: 90%;
+    height: 40%;
+    background-color: rgb(243, 249, 255);
+}
+
+#pic {
+    margin-left: 20px;
+}
+
+#information {
+    width: 90%;
+    height: 40%;
+    background-color: rgb(243, 249, 255);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    font-size: x-large;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.profile-inf {
+    display: flex;
+    width: 100%;
+    height: 30%;
+    margin-bottom: 20px;
+    justify-content: space-between;
+    margin-bottom: -5px;
+}
+
+#profile-word {
+    margin-left: 5px;
+    width: 30%;
+}
+
+#icon-profile {
+    margin-top: 5px;
+    width: 20%;
+    height: 80%;
+}
+
+#txt-profile {
+    margin-top: -30px;
+   
+    font-family: 'our-font';
+    margin-left: 10px;
+    text-align: left;
+    font-size: large;
+}
+
+.between .Skill,
+.courses {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: 60%;
+    border: dashed black 3px;
+    border-radius: 25px;
+    align-self: center;
+    margin-top: 15px;
+    gap: 3px;
+    justify-content: space-between;
+}
+
+.my-skill {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 50%;
+    align-self: center;
+    margin-top: 5px;
+    border-radius: 25px;
+
+}
+
+#prog-lang,
+#Soft-skill-word,
+#my-cours,
+#work-ex-word,
+#contact-me-word {
+    border-radius: 30px;
+    align-self: flex-start;
+    margin-left: 15px;
+    width: 75%;
+    height: 20%;
+    margin-top: 10px;
+    font-family: 'our-font';
+    font-size: xx-large;
+    background-color: rgb(220, 240, 255);
+    align-content: center;
+    text-align: center;
+    justify-self: center;
+    margin-bottom: 2px;
+}
+
+#prog-lang {
+    align-self: center;
+    width: 85%;
+
+}
+
+.skill-items {
+    width: 95%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.items {
+    display: flex;
+    font-family: 'our-font';
+    font-size: x-large;
+    margin-left: 15px;
+    gap: 5px;
+    margin-top: 5px;
+    
+}
+
+#it-text {
+    align-self: center;
+}
+
+.Soft-skill,
+.cours {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+
+}
+
+.Soft-skill {
+    height: 37%;
+}
+
+#Soft-skill-word {
+    align-self: center;
+    width: 40%;
+    margin-right: 15px;
+
+}
+
+.soft-item {
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+
+
+}
+
+.courses {
+    height: 40%;
+    justify-content: space-around;
+    border: 0;
+    background-color: rgb(220, 240, 255);
+    margin-bottom: 15px;
+}
+
+.cours {
+    width: 60%;
+    height: 90%;
+}
+
+#my-cours {
+    border-radius: 30px;
+    align-self: flex-start;
+    margin-left: 15px;
+    margin-top: 0;
+    width: 75%;
+    height: 15%;
+    background-color: rgb(220, 240, 255);
+    border: dashed black 3px;
+
+
+}
+
+.courses {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-evenly;
+}
+
+.cours1 {
+    align-content: center;
+    width: 40%;
+    height: 100%;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    height: 100%;
+    border: black solid 2px;
+    border-radius: 10px;
+
+}
+
+.items1 {
+
+    font-family: 'our-font';
+    justify-items: center;
+    font-size: 23px;
+}
+
+.top-right {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width: 90%;
+    height: 70%;
+    border-radius: 30px;
+    margin-top: 15px;
+    justify-content: space-evenly;
+
+
+}
+
+#work-ex-word {
+    height: 10%;
+    background: none;
+    align-self: center;
+}
+
+.items2,
+.items3 {
+    margin-left: 10px;
+    display: flex;
+    justify-content: flex-start;
+    font-family: 'our-font';
+    font-size: x-large;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+#it-texta {
+    margin-left: 15px;
+    width: 90%;
+    align-self: center;
+    font-family: 'our-font';
+    font-size: larger;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width: 90%;
+    height: 30%;
+    border: dashed black 3px;
+    border-radius: 30px;
+    margin-top: 15px;
+    justify-content: space-evenly;
+    margin-bottom: 15px;
+}
+
+.contact-me {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width: 90%;
+    height: 100%;
+    border-radius: 30px;
+    margin-top: 15px;
+    justify-content: space-evenly;
+    margin-bottom: 15px;
+    font-family: 'our-font';
+}
+
+#contact-me-word {
+    margin-top: -15px;
+    background: none;
+    align-self: center;
+}
+
+.items3 {
+    margin-right: 15px;
+    justify-content: flex-end;
+
+}
